@@ -1,0 +1,2 @@
+- contain JavaScript code related to a single UI element
+- may use specific global JavaScript code.
