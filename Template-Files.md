@@ -42,7 +42,7 @@ Example:
 
 `HtmlAttributes` and `HtmlAttributesSet` are likely to be added to laminas-view in the near future.
 
-### `$this->headLink()`
+### `$this->headLink()->appendStylesheet()` and `$this->headLink()->prependStylesheet()`
 
 Component templates should include additional CSS files using the `HeadLink` helper.
 
@@ -61,6 +61,10 @@ Example:
 ```php
 <?php $this->headScript()->appendFile('components/organisms/navigation/finna-tabs-nav/finna-tabs-nav.js'); ?>
 ```
+
+### `$this->jsTranslations()->addStrings()`
+
+Component templates should add translated strings for JavaScript using the `JsTranslations` helper.
 
 ## Variables
 
