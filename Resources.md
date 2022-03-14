@@ -2,7 +2,6 @@
 - [Bootstrap](https://getbootstrap.com/docs/3.4/)
 - [Browsersync](https://www.browsersync.io/docs)
 - [Code Guide](https://codeguide.co/)
-- [Gulp](https://gulpjs.com/docs/en/getting-started/quick-start)
 - [Less](http://lesscss.org/#overview)
 - [Pattern Lab](https://patternlab.io/docs/installing-pattern-lab/)
 - [VuFind](https://vufind.org/wiki/)

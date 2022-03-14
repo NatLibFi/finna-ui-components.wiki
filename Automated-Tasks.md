@@ -1,7 +1,3 @@
-The project uses [Gulp](https://gulpjs.com/) for automation of common tasks.
+The project uses npm scripts for automation of common tasks.
 
-For a list of all tasks with short descriptions type:
-
-```sh
-gulp --tasks
-```
+See the scripts section of `package.json`.

@@ -1,4 +1,4 @@
-Currently component files are also committed to the main NDL-VuFind repository just like any other files.
+Currently component files are also committed to the main NDL-VuFind2 repository just like any other files.
 
 Due to the way VuFind themes work, template, Less and JavaScript files are committed to separate file type specific base paths.
 
@@ -7,7 +7,7 @@ All component Less files are imported in `components.less`, which is imported in
 All component JavaScript files are added in `components.config.php`, which is included in `theme.config.php`.
 
 ```
-├── NDL-VuFind-ui-components/
+├── finna-ui-components/
 │   └── source/
 │       └── components/
 │           └── [componentType]/

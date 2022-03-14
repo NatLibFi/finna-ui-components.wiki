@@ -25,12 +25,12 @@ The components in this component library are regular VuFind theme templates, Les
 
 ## Component library website
 
-[Pattern Lab](https://patternlab.io/) is used to generate a static [component library website](https://natlibfi.github.io/NDL-VuFind-ui-components/) for viewing the components including their source code and documentation. The website also includes viewport resizer tools useful for ensuring that the components are fully responsive.
+[Pattern Lab](https://patternlab.io/) is used to generate a static [component library website](https://natlibfi.github.io/finna-ui-components/) for viewing the components including their source code and documentation. The website also includes viewport resizer tools useful for ensuring that the components are fully responsive.
 
 ## [[Automated tasks]]
 
-[Gulp](https://gulpjs.com/) is used for automation of common tasks.
+The `package.json` file contains scripts for automation of common tasks.
 
 ## Dependencies
 
-Although tools, technologies and methodologies such as Pattern Lab, Gulp, Less, Bootstrap and [[Atomic Design]] are currently used, **they are not hard dependencies and may be replaced, modified or left out**.
+Although tools, technologies and methodologies such as Pattern Lab, Less, Bootstrap and [[Atomic Design]] are currently used, **they are not hard dependencies and may be replaced, modified or left out**.

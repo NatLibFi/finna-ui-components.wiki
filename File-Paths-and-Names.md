@@ -8,7 +8,7 @@ All component file paths follow this structure:
 
 In the component library all component files have the same base path: `./source`. This means that all files related to a specific component are in the same folder.
 
-In NDL-VuFind the base path is file type specific: `./themes/finna2/js`, `./themes/finna2/less` and `./themes/finna2/templates`. VuFind does not have base paths for component [[documentation files]] or [[data files]].
+In VuFind the base path is file type specific: `./themes/finna2/js`, `./themes/finna2/less` and `./themes/finna2/templates`. VuFind does not have base paths for component [[documentation files]] or [[data files]].
 
 ### `[componentType]`
 

@@ -1,7 +1,7 @@
 Simplified directory structure showing the most important directories and files:
 
 ```
-├── NDL-VuFind-ui-components/
+├── finna-ui-components/
 │   ├── public/
 │   └── source/
 │       ├── components/
@@ -14,11 +14,10 @@ Simplified directory structure showing the most important directories and files:
 │       │               ├── [componentName].less
 │       │               ├── [componentName].md
 │       │               └── [componentName].phtml
+│       ├── css/
 │       ├── fonts/
-│       ├── icons/
-│       ├── images/
 │       ├── js/
-│       └── styles/
+│       └── less/
 │
 └── NDL-VuFind2/
     └── themes/

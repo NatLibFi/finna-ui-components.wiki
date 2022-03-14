@@ -24,7 +24,7 @@ state: complete
 ---
 ```
 
-This block is called front matter, and it is used in building the component library website and in some Gulp tasks.
+This block is called front matter, and it is used in building the component library website.
 
 | Key     | Allowed values                                       |
 | ------- | ---------------------------------------------------- |
