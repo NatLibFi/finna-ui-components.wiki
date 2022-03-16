@@ -2,12 +2,12 @@
 
 Components are rendered using the laminas-view [`PhpRenderer::render()`](https://docs.laminas.dev/laminas-view/php-renderer/#render) method, which is available via the `$this` pseudo-variable.
 
-The file name should contain the full path starting from the `components` folder.
+The file name should contain the component's path starting from the `components` folder and ending in the component folder name.
 
 Example:
 
 ```php
-<?= $this->render('components/molecules/containers/finna-panel/finna-panel.phtml', [
+<?= $this->render('components/molecules/containers/finna-panel', [
     'attributes' => ['class' => ['finna-panel-default', 'organisation-info-panel']],
     'heading' => $this->transEsc('organisation_info_navi_usage'),
     'headingLevel' => 4,

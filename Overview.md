@@ -6,9 +6,9 @@ The components in this component library are regular VuFind theme templates, Les
 
 - implement a single reusable UI element
 - contain only UI-related code
-- may only use vanilla PHP (with a few exceptions)
+- may only use vanilla PHP and allowed view helpers
 - may be made up of other components
-- can expect all provided data to be translated, escaped and otherwise valid for output.
+- will handle all HTML escaping in leaf components (components that do not render other components).
 
 ### [[Less files]] and [[JavaScript files]]
 
