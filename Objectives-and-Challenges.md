@@ -22,6 +22,11 @@ The objectives and challenges of this component library are common to most compo
 - Well-defined best practices
 - Increased prototyping and development speed
 
+### Forward-looking perspective
+
+- Facilitate the possibility of switching to a different templating language
+- Facilitate the possibility of a headless VuFind
+
 ## Challenges
 
 - Best way to integrate with VuFind
